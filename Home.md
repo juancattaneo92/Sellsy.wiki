@@ -1,1 +1,1 @@
-Welcome to the fullStack_project (Etsy clone) wiki!
+Welcome to the Sellsy wiki!
