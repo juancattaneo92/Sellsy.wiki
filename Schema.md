@@ -1,4 +1,4 @@
-USERS:
+## users
 | Column name  |     Data Type      |  Details                 |
 |--------------|:------------------:|-------------------------:|
 |  id          |       integer      |  not null, primary key   |
@@ -8,7 +8,7 @@ USERS:
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-PRODUCTS:
+## products
 | Column name  |     Data Type      |  Details                 |
 |--------------|:------------------:|-------------------------:|
 | id | integer |  not null, primary key  |
@@ -18,7 +18,7 @@ PRODUCTS:
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-COMMENTS/REVIEWS:
+## reviews
 | Column name  |     Data Type      |  Details  |
 |----------|:-------------:|------:|
 |  id          |       integer      |  not null, primary key   |
@@ -26,14 +26,14 @@ COMMENTS/REVIEWS:
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-RATING:
+## rating
 | Column name  |     Data Type      |  Details  |
 |----------|:-------------:|------:|
 |  id          |       integer      |  not null, primary key   |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-SHOPPING CART 
+## shoppingCart
 | Column name  |     Data Type      |  Details  |
 |----------|:-------------:|------:|
 |  id          |       integer      |  not null, primary key   |
