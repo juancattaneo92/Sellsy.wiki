@@ -1,4 +1,4 @@
-# ## MVP List for "Etsy"
+# MVP List for "Etsy"
 
 ## 1. Hosting on Heroku 
 
