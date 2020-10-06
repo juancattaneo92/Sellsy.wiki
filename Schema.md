@@ -15,8 +15,8 @@
 | `title` | string | not null |
 | `description` | text | not null |
 | `price` | integer | not null |
-| `rating` | integer | not null |
-| `review` | text | not null |
+| `review_id` | integer | not null, indexed, foreign key |
+| `rating_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
