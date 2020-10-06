@@ -1,4 +1,4 @@
-`## users`
+`users`
 | Column name  |     Data Type      |  Details                 |
 |--------------|:------------------:|-------------------------:|
 |  id          |       integer      |  not null, primary key   |
@@ -8,7 +8,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-## products
+`products`
 | Column name  |     Data Type      |  Details                 |
 |--------------|:------------------:|-------------------------:|
 | id | integer |  not null, primary key  |
@@ -20,7 +20,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-## reviews
+`reviews`
 | Column name  |     Data Type      |  Details  |
 |----------|:-------------:|------:|
 |  id          |       integer      |  not null, primary key   |
@@ -30,7 +30,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-## rating
+`rating`
 | Column name  |     Data Type      |  Details  |
 |----------|:-------------:|------:|
 |  id    |   integer  |  not null, primary key  |
@@ -39,7 +39,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-## shopping_cart
+`shopping_cart`
 | Column name  |     Data Type      |  Details  |
 |----------|:-------------:|------:|
 |  id  |  integer   |  not null, primary key   |
