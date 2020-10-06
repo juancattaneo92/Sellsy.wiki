@@ -15,6 +15,8 @@
 | title | string | not null |
 | description | text | not null |
 | price | integer | not null |
+| rating | integer | not null |
+| review | text | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -22,6 +24,7 @@
 | Column name  |     Data Type      |  Details  |
 |----------|:-------------:|------:|
 |  id          |       integer      |  not null, primary key   |
+| rating | integer | not null |
 | body | text  |  not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
@@ -30,10 +33,11 @@
 | Column name  |     Data Type      |  Details  |
 |----------|:-------------:|------:|
 |  id          |       integer      |  not null, primary key   |
+| rating | integer | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-## shoppingCart
+## shopping_cart
 | Column name  |     Data Type      |  Details  |
 |----------|:-------------:|------:|
 |  id          |       integer      |  not null, primary key   |
