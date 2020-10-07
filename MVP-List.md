@@ -1,4 +1,4 @@
-# MVP List for "Etsy"
+# MVP List for "Sellsy"
 
 ## 1. Hosting on Heroku 
 
