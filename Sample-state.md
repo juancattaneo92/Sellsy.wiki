@@ -1,6 +1,6 @@
 ```js
 {
-  Products: {
+  Entities: {
     Reviews: {
       1: {
         id: 1,
