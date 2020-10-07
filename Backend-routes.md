@@ -13,4 +13,4 @@
 
 `reviews`
 
-`shopping cart`
+`shopping_cart`
