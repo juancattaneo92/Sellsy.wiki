@@ -51,6 +51,7 @@
 |----------|:-------------:|------:|
 |  `id`  |  integer   |  not null, primary key  |
 | `user_id` | integer | not null, indexed, foreign key |
+| `product_id` | integer | not null, indexed, foreign key |
 | `quantity` | integer | not null 
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
@@ -58,3 +59,8 @@
 * User has one shopping cart
 * Shopping cart belongs to user
 * index on `user_id`
+
+* `product_id` references to `products` table
+* Product has one shopping_cart
+* Shopping Cart belongs to a product
+* index on `product_id`
