@@ -5,7 +5,7 @@ Welcome to the Sellsy wiki!
 Sellsy Live
 
 * [MVP list ](https://github.com/juancattaneo92/Sellsy/wiki/MVP-List)
-* [Schema](https://github.com/juancattaneo92/Sellsy/wiki/Schema)a
+* [Schema](https://github.com/juancattaneo92/Sellsy/wiki/Schema)
 * [Sample State](https://github.com/juancattaneo92/Sellsy/wiki/Sample-state)
 * [Frontend routes and components](https://github.com/juancattaneo92/Sellsy/wiki/Frontend-routes)
 * [Backend routes](https://github.com/juancattaneo92/Sellsy/wiki/Backend-routes)
