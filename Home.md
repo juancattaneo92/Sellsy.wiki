@@ -2,7 +2,7 @@ Welcome to the Sellsy wiki!
 
 # Sellsy Design Documents
 
-[Sellsy Live-Heroku](https://git.heroku.com/sellsy.git)
+[Sellsy Live-Heroku](https://sellsy.herokuapp.com/#/)
 
 * [MVP list ](https://github.com/juancattaneo92/Sellsy/wiki/MVP-List)
 * [Schema](https://github.com/juancattaneo92/Sellsy/wiki/Schema)
